@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <div class="outer-rim">
+            <div class="inner-rim">
+                <svg class="weather-scene" viewBox="0 0 500 500">
+                    <path class="sky-color" d="M0,0 H500 V500 H0 Z"></path>
+                    
+                    <path class="mountain" fill="#505050" d="M0,500 L200,300 L350,450 L500,200 V500 H0 Z"></path>
+                    
+                    <circle class="sun-or-moon" cx="100" cy="100" r="40"></circle>
+                    
+                    <g class="animated-clouds">
+                        <circle cx="150" cy="180" r="35" fill="#FFFFFF" opacity="0.9"></circle>
+                        <circle cx="200" cy="160" r="45" fill="#FFFFFF" opacity="0.9"></circle>
+                        <circle cx="250" cy="180" r="35" fill="#FFFFFF" opacity="0.9"></circle>
+                    </g>
+
+                    <g class="rain-group" style="display: none;">
+                        <line x1="150" y1="250" x2="150" y2="280" stroke="#ADD8E6" stroke-width="3" />
+                        <line x1="200" y1="220" x2="200" y2="250" stroke="#ADD8E6" stroke-width="3" />
+                        <line x1="250" y1="260" x2="250" y2="290" stroke="#ADD8E6" stroke-width="3" />
+                        <line x1="300" y1="230" x2="300" y2="260" stroke="#ADD8E6" stroke-width="3" />
+                        <line x1="180" y1="300" x2="180" y2="330" stroke="#ADD8E6" stroke-width="3" />
+                    </g>
+                </svg>
+
+                <div class="temperature">75°F</div>
+
+                <div class="controls-area">
+                    <button class="control-btn power-btn" title="On/Off">⏻</button>
+                    
+                    <div class="weather-controls">
+                        <div class="btn-weather icon-rain" title="Mode Hujan">🌧️</div>
+                        <div class="btn-weather icon-sun" title="Mode Cerah">☀️</div>
+                    </div>
+                    
+                    <button class="control-btn settings-btn" title="Ganti Satuan Suhu">⚙️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
